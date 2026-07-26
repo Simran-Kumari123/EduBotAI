@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBot - Your Personal Study Companion</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fonts: Lora for headings (human, academic), Inter for UI text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="auth-page">
+    <header class="navbar">
+        <div class="logo">
+            <i data-lucide="book-open" class="logo-icon"></i>
+            EduBot
+        </div>
+        <nav class="nav-links">
+            <a href="login.html">Log in</a>
+            <a href="register.html" class="btn btn-primary nav-btn">Get Started</a>
+        </nav>
+    </header>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Study smarter, <br>not harder.</h1>
+            <p class="hero-subtitle">Upload your lectures, notes, and diagrams. We'll help you summarize the chaos and quiz you on what actually matters.</p>
+            
+            <div class="action-buttons">
+                <a href="register.html" class="btn btn-primary">Start learning for free</a>
+                <a href="login.html" class="btn btn-outline">I already have an account</a>
+            </div>
+        </div>
+
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="feature-icon"><i data-lucide="file-text"></i></div>
+                <h3>Organize your materials</h3>
+                <p>Keep all your PDFs, texts, and media in one organized study library.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i data-lucide="sparkles"></i></div>
+                <h3>Understand faster</h3>
+                <p>Turn long lectures and confusing diagrams into clear, readable summaries.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i data-lucide="brain-circuit"></i></div>
+                <h3>Test your knowledge</h3>
+                <p>Challenge yourself with tailored quizzes to make sure the concepts stick.</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>
