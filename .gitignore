@@ -4,7 +4,6 @@
 # Ignore Node.js modules
 node_modules/
 # Ignore environment variables/secrets
-appsettings.json
 appsettings.Development.json
 *.db
 *.db-shm
